@@ -70,11 +70,10 @@
 
   /* About */
   .about{display:grid;grid-template-columns:1fr 1.3fr;gap:64px;align-items:start}
-  .about{grid-template-columns:1fr}
-  .about>figure{display:none}
-  .about-text{max-width:880px}
-  .portrait-box{overflow:hidden;aspect-ratio:3/4;background:var(--red)}
-  .portrait{width:100%;height:118%;background:repeating-linear-gradient(135deg,var(--red),var(--red) 12px,#a80f1b 12px,#a80f1b 24px);display:flex;align-items:flex-end;padding:14px;color:var(--blush);will-change:transform}
+  .about>figure{max-width:340px}
+  .portrait-box{overflow:hidden;aspect-ratio:3/4;background:var(--paper)}
+  .portrait{width:100%;height:118%;background:var(--paper)}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
   .caption{margin-top:8px;font-style:italic;font-size:14px;color:var(--muted)}
   .about-text p{font-size:clamp(19px,1.8vw,23px)}
   .about-text p+p{margin-top:1em}
@@ -173,6 +172,7 @@
     .kpis{grid-template-columns:1fr}
     .nav ul{display:none}
     .about{grid-template-columns:1fr;gap:36px}
+    .about>figure{max-width:200px}
     .projects{grid-template-columns:1fr}
     .project{padding:32px 0;border-left:0;border-top:1px solid var(--ink)}
     .project:first-child{border-top:0;padding-top:0}
@@ -237,8 +237,8 @@
     <div class="sec-head rv"><span class="label num-tag">01</span><h3 data-i18n="nav_about">About</h3></div>
     <div class="about">
       <figure class="rv">
-        <div class="portrait-box"><div class="portrait" data-parallax="-0.08"><span class="label">Your photo here</span></div></div>
-        <figcaption class="caption" data-i18n="portrait_caption">Replace with a portrait or a favorite simulation render.</figcaption>
+        <div class="portrait-box"><div class="portrait" data-parallax="-0.08"><img src="edison.jpg" alt="Portrait of Edison Ferreira Rojas" width="900" height="1200"></div></div>
+        <figcaption class="caption" data-i18n="portrait_caption">Edison Ferreira Rojas · Physicist</figcaption>
       </figure>
       <div class="about-text">
         <p class="rv" data-i18n="about_1">I'm a physicist who builds. I graduated in Physics (B.Sc., 2026) and I write the tools I need: numerical solvers, simulations and machine-learning models, built from scratch and running in the browser so anyone can try them.</p>
@@ -375,7 +375,7 @@ const T = {
     nav_about:"About", nav_work:"Selected Work", nav_skills:"Toolkit", nav_path:"Education", nav_contact:"Contact",
     hero_title:"I'm a physicist who <em>builds software and AI.</em>",
     hero_lede:"Trained in physics, working across full-stack development, software engineering, AI engineering and machine learning. I bring first-principles thinking to real products.",
-    portrait_caption:"Replace with a portrait or a favorite simulation render.",
+    portrait_caption:"Edison Ferreira Rojas · Physicist",
     about_1:"I'm a physicist who builds. I graduated in Physics (B.Sc., 2026) and I write the tools I need: numerical solvers, simulations and machine-learning models, built from scratch and running in the browser so anyone can try them.",
     about_2:"My training is in partial differential equations and statistical mechanics, applied to protein physics, diffusion models and cardiology. Recent work: I reproduced a 2026 Nature Communications model for protein–ligand dynamics on a laptop CPU and made its rollouts 1.52× faster; I built a Navier–Stokes blood-flow solver checked against eight analytical results; and I trained a neural network that learns a heel-fracture model with R² above 0.99.",
     about_3:"Physics trained me to model complex systems, debug from first principles and reason with noisy data. I'm looking for entry-level roles in machine learning and applied AI, AI engineering, full-stack development or software engineering, at startups, larger companies or consultancies, ideally on AI products, scientific software or health technology.",
@@ -407,7 +407,7 @@ const T = {
     nav_about:"Perfil", nav_work:"Trabajo destacado", nav_skills:"Herramientas", nav_path:"Formación", nav_contact:"Contacto",
     hero_title:"Soy físico y <em>construyo software e IA.</em>",
     hero_lede:"Formado en física, trabajo en desarrollo full-stack, ingeniería de software, ingeniería de IA y machine learning. Llevo el pensamiento desde primeros principios a productos reales.",
-    portrait_caption:"Reemplaza con un retrato o con el render de una simulación.",
+    portrait_caption:"Edison Ferreira Rojas · Físico",
     about_1:"Soy un físico que construye. Me gradué en Física (pregrado, 2026) y escribo las herramientas que necesito: solvers numéricos, simulaciones y modelos de machine learning, hechos desde cero y funcionando en el navegador para que cualquiera pueda probarlos.",
     about_2:"Mi formación está en ecuaciones diferenciales parciales y mecánica estadística, aplicadas a la física de proteínas, los modelos de difusión y la cardiología. Trabajo reciente: reproduje en la CPU de un portátil un modelo de 2026 de Nature Communications para dinámica proteína–ligando y aceleré sus rollouts 1,52 veces; construí un solver de Navier–Stokes para flujo sanguíneo verificado con ocho resultados analíticos; y entrené una red neuronal que aprende un modelo de fractura de talón con un R² superior a 0,99.",
     about_3:"La física me enseñó a modelar sistemas complejos, depurar desde primeros principios y razonar con datos ruidosos. Busco roles de entrada en machine learning e IA aplicada, ingeniería de IA, desarrollo full-stack o ingeniería de software, en startups, empresas grandes o consultoras, idealmente en productos de IA, software científico o tecnología de salud.",
