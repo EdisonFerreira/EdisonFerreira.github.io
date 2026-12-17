@@ -10,4 +10,4 @@ Projects shown on the site:
 - [heel-fracture-surrogate](https://github.com/EdisonFerreira/heel-fracture-surrogate): a biomechanics simulator and a neural-network surrogate.
 - [lbm-blood-flow](https://github.com/EdisonFerreira/lbm-blood-flow): a Lattice-Boltzmann blood-flow solver with an ML inverse problem.
 
-License: MIT for the code of this site. The poster and the paper in `assets/` are my own work.
+License: MIT for the code of this site. The poster and the paper in this repository are my own work.

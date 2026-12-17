@@ -90,12 +90,12 @@
   .project:last-child{padding-right:0}
   .thumb{aspect-ratio:4/5;overflow:hidden;margin-bottom:18px;background:var(--red);position:relative}
   .thumb .art{position:absolute;left:0;right:0;top:-12%;height:124%;will-change:transform;transition:filter .5s}
-  .project:nth-child(1) .art{background:#fff url(assets/simulador.png) center top/cover no-repeat}
-  .project:nth-child(2) .art{background:#fff url(assets/simulador-ns.png) center top/cover no-repeat}
-  .project:nth-child(3) .art{background:#fff url(assets/modelo-sustituto.png) center top/cover no-repeat}
+  .project:nth-child(1) .art{background:#fff url(simulador.png) center top/cover no-repeat}
+  .project:nth-child(2) .art{background:#fff url(simulador-ns.png) center top/cover no-repeat}
+  .project:nth-child(3) .art{background:#fff url(modelo-sustituto.png) center top/cover no-repeat}
   .project.wide{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;border-left:0;border-top:1px solid var(--ink);padding:40px 0 0;margin-top:40px}
   .project.wide .thumb{aspect-ratio:4/3;margin:0;background:#fff;border:1px solid var(--ink)}
-  .project.wide .art{background:#fff url(assets/md-engine.png) center/contain no-repeat}
+  .project.wide .art{background:#fff url(md-engine.png) center/contain no-repeat}
   .figs{display:grid;grid-template-columns:1fr 1fr;gap:40px 48px;margin:-24px 0 64px;padding-bottom:64px;border-bottom:1px solid var(--ink)}
   .figs figure{margin:0}
   .figs figure.wide{grid-column:1/-1}
@@ -256,7 +256,7 @@
   <div class="wrap">
     <div class="sec-head rv"><span class="label num-tag">02</span><h3 data-i18n="nav_work">Selected Work</h3></div>
     <article class="feature rv">
-      <a class="poster" href="assets/poster-neuralmd.pdf" aria-label="Open the poster as a PDF"><img src="assets/poster-neuralmd.jpg" alt="Scientific poster: Force Learning and Time Integration in NeuralMD" loading="lazy"></a>
+      <a class="poster" href="poster-neuralmd.pdf" aria-label="Open the poster as a PDF"><img src="poster-neuralmd.jpg" alt="Scientific poster: Force Learning and Time Integration in NeuralMD" loading="lazy"></a>
       <div>
         <span class="label" data-i18n="ft_tag">Machine Learning · Computational Biophysics</span>
         <h4 data-i18n="ft_title">Reproducing and probing NeuralMD, a 2026 Nature Communications model for protein–ligand dynamics</h4>
@@ -267,15 +267,15 @@
           <div class="kpi"><div class="v">6×10<sup style="font-size:.5em">−8</sup></div><div class="t" data-i18n="ft_k3">force-to-velocity gradient ratio</div></div>
         </div>
         <p class="scope" data-i18n="ft_scope">scope</p>
-        <div class="links"><a href="assets/poster-neuralmd.pdf" data-i18n="ft_poster">Poster (PDF)</a><a href="assets/paper-neuralmd.pdf" data-i18n="ft_paper">Paper (PDF)</a><a href="https://github.com/EdisonFerreira/neuralmd-study">Code</a></div>
+        <div class="links"><a href="poster-neuralmd.pdf" data-i18n="ft_poster">Poster (PDF)</a><a href="paper-neuralmd.pdf" data-i18n="ft_paper">Paper (PDF)</a><a href="https://github.com/EdisonFerreira/neuralmd-study">Code</a></div>
       </div>
     </article>
     <div class="figs">
-      <figure class="rv"><img src="assets/nmd-gradient.png" alt="Gradient norm of the velocity and force networks under three integrator settings" loading="lazy">
+      <figure class="rv"><img src="nmd-gradient.png" alt="Gradient norm of the velocity and force networks under three integrator settings" loading="lazy">
         <figcaption><b data-i18n="fg1_tag">Finding</b><span data-i18n="fg1">With Euler and a one-frame window, the loss does not depend on the force. The force network gets 6×10⁻⁸ of the velocity network's gradient; a longer window or RK4 raises it by about six orders of magnitude.</span></figcaption></figure>
-      <figure class="rv"><img src="assets/nmd-rmse.png" alt="Rollout RMSE of trained variants against trivial predictors" loading="lazy">
+      <figure class="rv"><img src="nmd-rmse.png" alt="Rollout RMSE of trained variants against trivial predictors" loading="lazy">
         <figcaption><b data-i18n="fg2_tag">Result</b><span data-i18n="fg2">After 25 epochs, all three integrators beat a frozen ligand by 9–10% in RMSE. Extrapolating the last velocity is far worse. The structural metrics got worse, and the work reports that.</span></figcaption></figure>
-      <figure class="wide rv"><img src="assets/nmd-engineering.png" alt="Spurious solver steps from float32 rounding and the speed-up from the receptor cache" loading="lazy">
+      <figure class="wide rv"><img src="nmd-engineering.png" alt="Spurious solver steps from float32 rounding and the speed-up from the receptor cache" loading="lazy">
         <figcaption><b data-i18n="fg3_tag">Engineering</b><span data-i18n="fg3">Float32 rounding of the time grid added 31% more model evaluations in training. Caching the fixed-receptor branch makes free rollouts 1.52× faster, with a maximum trajectory difference of 0 Å.</span></figcaption></figure>
     </div>
     <div class="projects">
